@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-12-04",
   "days": [
     {
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "weather": {
-        "rain": 83,
-        "temp": 28
+        "rain": 6,
+        "temp": 30
       },
       "picks": [
         "museum-of-possibilities",
-        "vivekananda-house",
-        "vinyl-and-brew"
+        "valluvar-kottam",
+        "dakshinachitra"
       ]
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "weather": {
-        "rain": 2,
-        "temp": 28
+        "rain": 6,
+        "temp": 30
       },
       "picks": [
         "valluvar-kottam",
