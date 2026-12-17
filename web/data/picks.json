@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-17",
   "days": [
     {
-      "date": "2026-12-12",
+      "date": "2026-12-19",
       "weather": {
-        "rain": 10,
-        "temp": 30
+        "rain": 2,
+        "temp": 29
       },
       "picks": [
         "museum-of-possibilities",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-20",
       "weather": {
-        "rain": 0,
-        "temp": 30
+        "rain": 31,
+        "temp": 29
       },
       "picks": [
         "valluvar-kottam",
